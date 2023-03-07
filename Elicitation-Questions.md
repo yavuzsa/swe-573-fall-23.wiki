@@ -8,3 +8,4 @@
 * Should the post be moderated, if so to which degree?
 * Should the users be able to delete or edit their previous posts? 
 * Should we have a profile page for users? 
+* Should the users be able to add images to their posts?
