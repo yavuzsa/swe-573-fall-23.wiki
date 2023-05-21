@@ -1,3 +1,3 @@
-# First page I have created for the project's wiki!
+# About this project
 
-Nothing here yet :)
+This project is intented to be an app where people can share stories from any point of their life or stories they have heard from people around them.
